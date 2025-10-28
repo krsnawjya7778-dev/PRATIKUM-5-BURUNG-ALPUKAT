@@ -1,0 +1,201 @@
+html{
+    background-color: white;
+}
+
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 80%;
+    max-width: 990px;
+    margin: 30px auto;
+    background-color: rgb(206, 206, 206);
+    border-radius: 10px;
+    box-shadow:rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.header{
+    margin: 10px auto;
+    padding: 10px;
+    background-color:rgb(206,206,206);
+    border-radius:10px ;
+    width: 95%;
+    height: 95%;
+}
+
+h1{
+    border-bottom: 2px solid #a12a2a;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+blockquote{
+    width: 80%;
+    margin: 20px auto;
+    padding: 15px 10px;
+    background-color: gold;
+    border: 1px solid #c9c374;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow:rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+/*MENU*/
+.container-pilihan ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    gap: 50px;
+}
+
+.container-pilihan li{
+    margin: 0 15px;
+}
+
+.container-pilihan a{
+    text-decoration: none;
+}
+
+.container-pilihan a:hover{
+    background-color:cornflowerblue;
+    transition: .3s ease-in-out;
+    transition-delay: .2s;
+}
+
+/*GAMBAR 1*/
+.gambar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 50px;
+    background-color: #8f857e;
+    border-radius: 10px;
+    margin: 50px;
+    padding: 50px;
+}
+
+.gambar img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 5px solid black;
+    border-radius: 10px;
+}
+
+/*DESKRIPSI*/
+.isi{
+    margin: 10px;
+    padding: 10px;
+    background-color: #8f857e;
+    border-radius: 10px;
+    width: 95%;
+    height: 95%;
+}
+
+.jawa{
+    color: #ffd6a5;
+    font-size: 20px;
+}
+
+/*BAGIAN PROFIL*/
+.profil{
+    margin: 10px;
+    padding: 10px;
+    background-color: #8f857e;
+    border-radius: 10px;
+    width: 95%;
+    height: 95%;
+}
+
+.profil h3{
+    text-align: center;
+}
+
+.profil ul,li{
+    margin:6px ;
+    padding:6px ;
+    font-size: 18px;
+}
+
+/*BAGIAN BETERNAK*/
+.beternak{
+    margin: 10px;
+    padding: 10px;
+    background-color: #8f857e;
+    border-radius: 10px;
+    width: 95%;
+    height: 95%;
+}
+
+.beternak h3{
+    text-align: center;
+}
+
+.beternak ul,li{
+    margin:2px ;
+    padding:2px ;
+    font-size: 18px;
+}
+
+/*BAGIAN KOLEKSI*/
+.koleksi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 30px;
+    background-color: #8f857e;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.koleksi img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 2px solid black;
+}
+
+/*BAGIAN PROMO*/
+.promo{
+    margin: 20px auto;
+    padding: 20px;
+    border-radius:5px ;
+    width: 50%;
+    height: 50%;
+}
+
+.promo h2{
+    text-align: center;
+}
+
+.promo h3{
+    text-align: center;
+}
+
+.promo h4{
+    color: crimson;
+    text-align:center;
+}
+
+.promo-ol{
+    display: flex;
+    text-align: center;
+    list-style: none;
+    gap: 30px;  
+}
+
+.promo-ol li{
+    display: flex;
+    text-align: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.promo-ol li:hover{
+    background-color:cornflowerblue;
+    transition: .3s ease-in-out;
+    transition-delay: .2s;
+}
